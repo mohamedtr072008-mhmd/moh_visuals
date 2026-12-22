@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>moh.visuals_dz | فيديوهات إشهار وتصاميم بالذكاء الصناعي</title>
+<meta name="description" content="تصميم لوغو، منشورات، فيديوهات إشهار بالذكاء الصناعي وإدارة TikTok. أسعار من 1000 دج.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--card:#141414;--line:#2a2a2a;--o:#ff6a00;--o2:#ffb020;--t:#f7f3ee;--m:#a9a29a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Cairo,system-ui,Tahoma,sans-serif;background:var(--bg);color:var(--t);line-height:1.7;overflow-x:hidden;padding-bottom:90px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:auto;padding:0 18px}
+header{position:sticky;top:0;z-index:20;background:rgba(10,10,10,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font-weight:900;font-size:1.15rem;direction:ltr}.logo b{color:var(--o)}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--o),var(--o2));color:#111;font-weight:900;font-family:inherit;border:0;border-radius:50px;padding:13px 28px;font-size:1rem;cursor:pointer;box-shadow:0 8px 28px rgba(255,106,0,.35);transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn.ghost{background:none;color:var(--t);border:2px solid var(--line);box-shadow:none}
+header .btn{padding:6px 18px;font-size:.9rem}
+.hero{position:relative;padding:48px 0 30px;text-align:center}
+.hero:before{content:"";position:absolute;inset:-100px 0 auto;height:600px;background:radial-gradient(circle at 50% 35%,rgba(255,106,0,.28),transparent 62%);pointer-events:none}
+.hero .wrap{position:relative}
+.tag{display:inline-block;border:1px solid var(--o);color:var(--o2);border-radius:50px;padding:3px 16px;font-size:.85rem;font-weight:600}
+h1{font-size:clamp(2.1rem,8vw,4.2rem);font-weight:900;line-height:1.3;margin:16px 0}
+h1 span{background:linear-gradient(90deg,var(--o),var(--o2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--m);max-width:580px;margin:0 auto 24px;font-size:1.08rem}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.art{display:block;width:100%;height:auto;border-radius:24px;border:1px solid var(--line);background:#111}
+.hero .art{margin-top:36px}
+.strip{background:var(--o);color:#111;font-weight:900;overflow:hidden;white-space:nowrap;padding:10px 0;direction:ltr}
+.strip div{display:inline-block;animation:move 22s linear infinite}
+.strip span{padding:0 18px}
+@keyframes move{to{transform:translateX(-50%)}}
+section{padding:64px 0 0;scroll-margin-top:60px}
+h2{font-size:clamp(1.7rem,6vw,2.6rem);font-weight:900;text-align:center;line-height:1.4}
+.sub{text-align:center;color:var(--m);margin-bottom:28px}
+.gallery{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+figure{position:relative}
+figcaption{position:absolute;bottom:12px;right:12px;background:rgba(0,0,0,.75);padding:4px 16px;border-radius:50px;font-weight:800;border:1px solid var(--line)}
+.plans{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;display:flex;flex-direction:column}
+.plan.best{border:2px solid var(--o);box-shadow:0 0 45px rgba(255,106,0,.22)}
+.badge{align-self:flex-start;background:var(--o);color:#111;font-weight:900;border-radius:50px;padding:0 14px;font-size:.8rem;margin-bottom:8px}
+.price{font-size:3rem;font-weight:900;color:var(--o);line-height:1.2}.price small{font-size:1rem;color:var(--m)}
+.plan ul{list-style:none;margin:14px 0;flex:1}
+.plan li button{width:100%;display:flex;gap:10px;align-items:center;text-align:right;background:none;border:0;border-bottom:1px solid var(--line);color:var(--t);font:inherit;padding:14px 0;cursor:pointer}
+.plan li button:after{content:"←";margin-right:auto;color:var(--o);font-weight:900}
+.plan li button:hover{color:var(--o2)}
+.hint{font-size:.85rem;color:var(--m);text-align:center}
+.steps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:24px}
+.step{background:var(--card);border-radius:20px;padding:22px;border:1px solid var(--line)}
+.step b{display:block;font-size:2.4rem;color:var(--o);line-height:1.2}
+form{max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:24px}
+label{display:block;font-weight:800;margin:14px 0 6px}
+input,select,textarea{width:100%;background:#0d0d0d;border:1px solid var(--line);border-radius:14px;color:var(--t);font:inherit;font-size:16px;padding:13px 14px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--o);border-color:transparent}
+form .btn{width:100%;margin-top:20px;font-size:1.15rem}
+#fallback{display:none;text-align:center;margin-top:12px;color:var(--o2);text-decoration:underline}
+footer{text-align:center;color:var(--m);padding:56px 18px 0;font-size:.9rem}
+.wa{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;background:#25d366;color:#07240f;font-weight:900;border-radius:50px;padding:12px 20px;box-shadow:0 8px 25px rgba(0,0,0,.5)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="logo" href="#top">moh.<b>visuals</b>_dz</a>
+  <a class="btn" href="#order">اطلب دروك</a>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <span class="tag">📍 من بسكرة · نخدم أونلاين</span>
+  <h1>خلّي محلّك <span>يبان</span><br>ويجيب الزبائن</h1>
+  <p>أنا Mohamed، نصمملك لوغو ومنشورات وفيديوهات إشهار بالذكاء الصناعي، ونتهلالك في صفحاتك التجارية.</p>
+  <div class="actions">
+    <a class="btn" href="#order">ابعت طلبك</a>
+    <a class="btn ghost" href="#prices">شوف الأسعار</a>
+  </div>
+
+  <svg class="art" viewBox="0 0 800 520" role="img" aria-label="تليفون يعرض فيديو إشهار">
+    <defs>
+      <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6a00"/><stop offset="1" stop-color="#ffb020"/></linearGradient>
+      <radialGradient id="r"><stop offset="0" stop-color="#ff6a00" stop-opacity=".55"/><stop offset="1" stop-color="#ff6a00" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="800" height="520" fill="#111"/>
+    <circle cx="400" cy="260" r="330" fill="url(#r)"/>
+    <g fill="none" stroke="#ff6a00" stroke-opacity=".3"><circle cx="400" cy="260" r="210"/><circle cx="400" cy="260" r="290"/></g>
+    <rect x="285" y="35" width="230" height="450" rx="38" fill="#050505" stroke="#444" stroke-width="4"/>
+    <rect x="299" y="50" width="202" height="420" rx="26" fill="url(#g)"/>
+    <circle cx="400" cy="200" r="55" fill="#111"/><path d="M385 172l45 28-45 28z" fill="#fff"/>
+    <rect x="320" y="370" width="160" height="14" rx="7" fill="#111"/>
+    <rect x="360" y="398" width="120" height="10" rx="5" fill="#111" opacity=".6"/>
+    <rect x="320" y="435" width="160" height="6" rx="3" fill="#111" opacity=".35"/><rect x="320" y="435" width="95" height="6" rx="3" fill="#111"/>
+    <g transform="translate(75 105) rotate(-8)"><rect width="160" height="105" rx="18" fill="#1b1b1b" stroke="#ff6a00" stroke-width="3"/><circle cx="62" cy="55" r="30" fill="none" stroke="url(#g)" stroke-width="10"/><circle cx="62" cy="55" r="10" fill="#fff"/><path d="M110 40l35-18v66l-35-18z" fill="url(#g)"/></g>
+    <g transform="translate(570 300) rotate(9)"><rect width="150" height="150" rx="20" fill="#1b1b1b" stroke="#ffb020" stroke-width="3"/><path d="M15 115l40-48 28 30 20-22 32 40z" fill="url(#g)"/><circle cx="108" cy="40" r="17" fill="#fff"/></g>
+    <g fill="#ffb020"><path d="M620 90l10 28 28 10-28 10-10 28-10-28-28-10 28-10z"/><path d="M160 350l7 19 19 7-19 7-7 19-7-19-19-7 19-7z"/></g>
+  </svg>
+</div></div>
+
+<div class="strip" aria-hidden="true"><div id="marq"></div></div>
+
+<section><div class="wrap">
+  <h2>واش نقدر نديرلك</h2>
+  <p class="sub">محل، منتج، ولا مناسبة</p>
+  <div class="gallery">
+    <figure>
+      <svg class="art" viewBox="0 0 400 400" aria-hidden="true"><rect width="400" height="400" fill="#17100a"/><circle cx="200" cy="200" r="170" fill="#ff6a00" opacity=".14"/><path d="M80 170h240v150H80z" fill="#222"/><path d="M65 120h270l15 55H50z" fill="#ff6a00"/><g fill="#ffb020"><path d="M110 120h45l-3 55h-52zM200 120h45l10 55h-55z"/></g><rect x="105" y="205" width="85" height="70" fill="#ffd9a0"/><rect x="225" y="205" width="70" height="115" fill="#0a0a0a" stroke="#ff6a00" stroke-width="5"/><rect x="130" y="80" width="140" height="30" rx="8" fill="#fff"/><path d="M40 320h320" stroke="#ff6a00" stroke-width="6"/></svg>
+      <figcaption>إشهار محلك</figcaption>
+    </figure>
+    <figure>
+      <svg class="art" viewBox="0 0 400 400" aria-hidden="true"><rect width="400" height="400" fill="#100d14"/><circle cx="200" cy="190" r="150" fill="#ffb020" opacity=".16"/><ellipse cx="200" cy="325" rx="130" ry="24" fill="#222"/><rect x="150" y="145" width="100" height="175" rx="22" fill="#ff6a00"/><rect x="170" y="112" width="60" height="38" fill="#ddd"/><rect x="160" y="65" width="80" height="52" rx="10" fill="#222" stroke="#ffb020" stroke-width="4"/><rect x="165" y="200" width="70" height="65" rx="8" fill="#111"/><path d="M167 165v135" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".5"/><path d="M95 110l8 22 22 8-22 8-8 22-8-22-22-8 22-8zM310 210l6 17 17 6-17 6-6 17-6-17-17-6 17-6z" fill="#ffb020"/></svg>
+      <figcaption>فيديو منتجك</figcaption>
+    </figure>
+    <figure>
+      <svg class="art" viewBox="0 0 400 400" aria-hidden="true"><rect width="400" height="400" fill="#140d0b"/><circle cx="200" cy="210" r="160" fill="#ff6a00" opacity=".16"/><rect x="90" y="230" width="220" height="100" rx="18" fill="#ff6a00"/><rect x="125" y="160" width="150" height="75" rx="16" fill="#ffb020"/><path d="M90 260q27 35 55 0t55 0t55 0t55 0v-30H90z" fill="#fff"/><g stroke="#fff" stroke-width="10"><path d="M160 160v-45M200 160v-55M240 160v-45"/></g><g fill="#ffb020"><ellipse cx="160" cy="98" rx="9" ry="15"/><ellipse cx="200" cy="88" rx="9" ry="15"/><ellipse cx="240" cy="98" rx="9" ry="15"/></g><g fill="#fff"><circle cx="70" cy="90" r="7"/><circle cx="330" cy="120" r="9"/><circle cx="320" cy="60" r="5"/><circle cx="60" cy="190" r="5"/></g><path d="M50 335h300" stroke="#444" stroke-width="10"/></svg>
+      <figcaption>تهنئة عيد ميلاد وزواج</figcaption>
+    </figure>
+  </div>
+</div></section>
+
+<section id="prices"><div class="wrap">
+  <h2>الأسعار</h2>
+  <p class="sub">اعفس على الخدمة باش تتزاد في الطلب</p>
+  <div class="plans" id="plans"></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>كيفاش نخدمو</h2>
+  <div class="steps">
+    <div class="step"><b>1</b>تختار الخدمة وتعمّر الاستمارة.</div>
+    <div class="step"><b>2</b>يوصلني طلبك في واتساب ونتفاهمو على التفاصيل.</div>
+    <div class="step"><b>3</b>نخدملك ونبعتلك الخدمة.</div>
+  </div>
+</div></section>
+
+<section id="order"><div class="wrap">
+  <h2>ابعت طلبك</h2>
+  <p class="sub">عمّر وابعت، تكمل في واتساب</p>
+  <form id="f">
+    <label for="n">الاسم</label>
+    <input id="n" required autocomplete="name" placeholder="اسمك">
+    <label for="ph">رقم الهاتف</label>
+    <input id="ph" type="tel" inputmode="numeric" autocomplete="tel" dir="ltr" style="text-align:right" required maxlength="10" pattern="0[5-7][0-9]{8}" placeholder="0XXXXXXXXX" title="رقم موبايل من 10 أرقام يبدا بـ 05 ولا 06 ولا 07">
+    <label for="w">الولاية</label>
+    <select id="w" required><option value="">اختار ولايتك</option><option>أدرار</option><option>آفلو</option><option>الأبيض سيدي الشيخ</option><option>الأغواط</option><option>البليدة</option><option>البويرة</option><option>البيض</option><option>الجزائر</option><option>الجلفة</option><option>الشلف</option><option>الطارف</option><option>العريشة</option><option>القنطرة</option><option>المدية</option><option>المسيلة</option><option>المغير</option><option>المنيعة</option><option>النعامة</option><option>الوادي</option><option>إليزي</option><option>أم البواقي</option><option>أولاد جلال</option><option>بئر العاتر</option><option>باتنة</option><option>بجاية</option><option>برج باجي مختار</option><option>برج بوعريريج</option><option>بريكة</option><option>بسكرة</option><option>بشار</option><option>بني عباس</option><option>بوسعادة</option><option>بومرداس</option><option>تبسة</option><option>تقرت</option><option>تلمسان</option><option>تمنراست</option><option>تندوف</option><option>تيارت</option><option>تيبازة</option><option>تيزي وزو</option><option>تيسمسيلت</option><option>تيميمون</option><option>جانت</option><option>جيجل</option><option>خنشلة</option><option>سطيف</option><option>سعيدة</option><option>سكيكدة</option><option>سوق أهراس</option><option>سيدي بلعباس</option><option>عنابة</option><option>عين الدفلى</option><option>عين تموشنت</option><option>عين صالح</option><option>عين قزام</option><option>عين وسارة</option><option>غرداية</option><option>غليزان</option><option>قالمة</option><option>قسنطينة</option><option>قصر البخاري</option><option>قصر الشلالة</option><option>مستغانم</option><option>مسعد</option><option>معسكر</option><option>ميلة</option><option>ورقلة</option><option>وهران</option></select>
+    <label for="s">نوع الخدمة</label>
+    <select id="s" required><option value="">اختار الخدمة</option></select>
+    <label for="d">واش تحب؟</label>
+    <textarea id="d" rows="4" required placeholder="مثلا: محل ملابس، حاب فيديو إشهار للسلعة الجديدة..."></textarea>
+    <button class="btn" type="submit">ابعت الطلب</button>
+    <a id="fallback" target="_blank" rel="noopener">إذا ما تحلش واتساب، اعفس هنا</a>
+  </form>
+</div></section>
+</main>
+
+<footer>
+  <div class="logo">moh.<b>visuals</b>_dz</div>
+  <p>Instagram: <a href="https://instagram.com/mohamed.__tr" target="_blank" rel="noopener"><bdi dir="ltr">@mohamed.__tr</bdi></a> · TikTok: <a href="https://tiktok.com/@mohamed_._tr" target="_blank" rel="noopener"><bdi dir="ltr">@mohamed_._tr</bdi></a></p>
+</footer>
+
+<a class="wa" href="https://wa.me/213555650283" target="_blank" rel="noopener">واتساب 💬</a>
+
+<script>
+// بدّل الأسعار ولا الخدمات من هنا
+const plans=[
+ {p:1000,t:"البداية",l:["تصميم لوغو لمحل","تصميم منشور Instagram / TikTok","كتابة وصف و سيناريو فيديو"]},
+ {p:1500,t:"الفيديو",l:["فيديو إشهار 15 ثانية لمحل","فيديو منتج واحد (ملابس، أكل، مكياج)","فيديو تهنئة عيد ميلاد / زواج بالذكاء الصناعي"]},
+ {p:3000,t:"المحترف",best:true,l:["باقة كاملة: لوغو + فيديو إشهار + 3 منشورات","فيديو إشهار 30 ثانية + صوت","إدارة TikTok لمدة أسبوع: 3 فيديوهات"]}
+];
+const sel=document.getElementById('s'),box=document.getElementById('plans');
+plans.forEach(g=>{
+  const card=document.createElement('div');card.className='plan'+(g.best?' best':'');
+  card.innerHTML=(g.best?'<span class="badge">⭐ الباقات الكبيرة</span>':'')+`<h3>${g.t}</h3><div class="price">${g.p} <small>DA</small></div><ul></ul>`;
+  const og=document.createElement('optgroup');og.label=g.p+' DA';
+  g.l.forEach(name=>{
+    const value=`${name} (${g.p} DA)`;
+    og.appendChild(new Option(name,value));
+    const li=document.createElement('li'),b=document.createElement('button');
+    b.type='button';b.textContent=name;
+    b.onclick=()=>{sel.value=value;document.getElementById('order').scrollIntoView()};
+    li.appendChild(b);card.querySelector('ul').appendChild(li);
+  });
+  sel.appendChild(og);box.appendChild(card);
+});
+const words=['لوغو','فيديو إشهار','منشورات','سيناريو','تهنئة','إدارة TikTok'].map(w=>`<span dir="rtl">${w} ✦</span>`).join('');
+document.getElementById('marq').innerHTML=words.repeat(8);
+document.getElementById('f').addEventListener('submit',e=>{
+  e.preventDefault();
+  const msg=`سلام، حاب نطلب خدمة 👋\nالاسم: ${document.getElementById('n').value.trim()}\nالهاتف: ${document.getElementById('ph').value}\nالولاية: ${document.getElementById('w').value}\nالخدمة: ${sel.value}\nالتفاصيل: ${document.getElementById('d').value.trim()}`;
+  const url='https://wa.me/213555650283?text='+encodeURIComponent(msg);
+  const a=document.getElementById('fallback');a.href=url;a.style.display='block';
+  window.location.href=url;
+});
+</script>
+</body>
+</html>
