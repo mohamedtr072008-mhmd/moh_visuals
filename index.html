@@ -1,202 +1,318 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>moh.visuals_dz | فيديوهات إشهار وتصاميم بالذكاء الصناعي</title>
-<meta name="description" content="تصميم لوغو، منشورات، فيديوهات إشهار بالذكاء الصناعي وإدارة TikTok. أسعار من 1000 دج.">
-<meta name="theme-color" content="#0a0a0a">
+<title>MOH | فيديوهات إشهارية بالذكاء الاصطناعي</title>
+<meta name="description" content="moh.visuals_dz: فيديوهات وتصاميم إشهارية بالذكاء الاصطناعي. نخلي براندك يبان بروفيسيونال.">
+<meta name="theme-color" content="#090806">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0a0a0a;--card:#141414;--line:#2a2a2a;--o:#ff6a00;--o2:#ffb020;--t:#f7f3ee;--m:#a9a29a}
+:root{--black:#090806;--coal:#12100C;--beige:#E9DFCB;--ivory:#F5EEDF;--gold:#C9A45C;--gold-deep:#80601F;
+--serif:"Amiri","Cormorant Garamond",Georgia,serif;--latin:"Cormorant Garamond","Playfair Display",Georgia,serif;--sans:"Tajawal",system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Cairo,system-ui,Tahoma,sans-serif;background:var(--bg);color:var(--t);line-height:1.7;overflow-x:hidden;padding-bottom:90px}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--black);color:var(--beige);font-family:var(--sans);font-size:17px;font-weight:300;line-height:1.85;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1100px;margin:auto;padding:0 18px}
-header{position:sticky;top:0;z-index:20;background:rgba(10,10,10,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
-.logo{font-weight:900;font-size:1.15rem;direction:ltr}.logo b{color:var(--o)}
-.btn{display:inline-block;background:linear-gradient(135deg,var(--o),var(--o2));color:#111;font-weight:900;font-family:inherit;border:0;border-radius:50px;padding:13px 28px;font-size:1rem;cursor:pointer;box-shadow:0 8px 28px rgba(255,106,0,.35);transition:transform .2s}
-.btn:hover{transform:translateY(-3px)}
-.btn.ghost{background:none;color:var(--t);border:2px solid var(--line);box-shadow:none}
-header .btn{padding:6px 18px;font-size:.9rem}
-.hero{position:relative;padding:48px 0 30px;text-align:center}
-.hero:before{content:"";position:absolute;inset:-100px 0 auto;height:600px;background:radial-gradient(circle at 50% 35%,rgba(255,106,0,.28),transparent 62%);pointer-events:none}
-.hero .wrap{position:relative}
-.tag{display:inline-block;border:1px solid var(--o);color:var(--o2);border-radius:50px;padding:3px 16px;font-size:.85rem;font-weight:600}
-h1{font-size:clamp(2.1rem,8vw,4.2rem);font-weight:900;line-height:1.3;margin:16px 0}
-h1 span{background:linear-gradient(90deg,var(--o),var(--o2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{color:var(--m);max-width:580px;margin:0 auto 24px;font-size:1.08rem}
-.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.art{display:block;width:100%;height:auto;border-radius:24px;border:1px solid var(--line);background:#111}
-.hero .art{margin-top:36px}
-.strip{background:var(--o);color:#111;font-weight:900;overflow:hidden;white-space:nowrap;padding:10px 0;direction:ltr}
-.strip div{display:inline-block;animation:move 22s linear infinite}
-.strip span{padding:0 18px}
-@keyframes move{to{transform:translateX(-50%)}}
-section{padding:64px 0 0;scroll-margin-top:60px}
-h2{font-size:clamp(1.7rem,6vw,2.6rem);font-weight:900;text-align:center;line-height:1.4}
-.sub{text-align:center;color:var(--m);margin-bottom:28px}
-.gallery{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-figure{position:relative}
-figcaption{position:absolute;bottom:12px;right:12px;background:rgba(0,0,0,.75);padding:4px 16px;border-radius:50px;font-weight:800;border:1px solid var(--line)}
-.plans{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
-.plan{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;display:flex;flex-direction:column}
-.plan.best{border:2px solid var(--o);box-shadow:0 0 45px rgba(255,106,0,.22)}
-.badge{align-self:flex-start;background:var(--o);color:#111;font-weight:900;border-radius:50px;padding:0 14px;font-size:.8rem;margin-bottom:8px}
-.price{font-size:3rem;font-weight:900;color:var(--o);line-height:1.2}.price small{font-size:1rem;color:var(--m)}
-.plan ul{list-style:none;margin:14px 0;flex:1}
-.plan li button{width:100%;display:flex;gap:10px;align-items:center;text-align:right;background:none;border:0;border-bottom:1px solid var(--line);color:var(--t);font:inherit;padding:14px 0;cursor:pointer}
-.plan li button:after{content:"←";margin-right:auto;color:var(--o);font-weight:900}
-.plan li button:hover{color:var(--o2)}
-.hint{font-size:.85rem;color:var(--m);text-align:center}
-.steps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:24px}
-.step{background:var(--card);border-radius:20px;padding:22px;border:1px solid var(--line)}
-.step b{display:block;font-size:2.4rem;color:var(--o);line-height:1.2}
-form{max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:24px}
-label{display:block;font-weight:800;margin:14px 0 6px}
-input,select,textarea{width:100%;background:#0d0d0d;border:1px solid var(--line);border-radius:14px;color:var(--t);font:inherit;font-size:16px;padding:13px 14px}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--o);border-color:transparent}
-form .btn{width:100%;margin-top:20px;font-size:1.15rem}
-#fallback{display:none;text-align:center;margin-top:12px;color:var(--o2);text-decoration:underline}
-footer{text-align:center;color:var(--m);padding:56px 18px 0;font-size:.9rem}
-.wa{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;background:#25d366;color:#07240f;font-weight:900;border-radius:50px;padding:12px 20px;box-shadow:0 8px 25px rgba(0,0,0,.5)}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.wrap{width:min(1120px,100% - 48px);margin-inline:auto}
+section{padding:clamp(96px,14vw,168px) 0}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.3rem,7vw,4rem);line-height:1.35;text-align:center;margin-bottom:clamp(48px,7vw,80px)}
+h3{font-family:var(--serif);font-weight:700;font-size:1.6rem;line-height:1.5}
+.gold{background:linear-gradient(105deg,#8C6A2F 0%,#C9A45C 30%,#F6E6B4 48%,#C9A45C 64%,#8C6A2F 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* hero */
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;padding:88px 24px;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 70% 45% at 50% 38%,rgba(201,164,92,.17),transparent 70%)}
+.frame{position:absolute;inset:20px;pointer-events:none;--c:linear-gradient(var(--gold),var(--gold));
+background:var(--c) top left/34px 1px,var(--c) top left/1px 34px,var(--c) top right/34px 1px,var(--c) top right/1px 34px,var(--c) bottom left/34px 1px,var(--c) bottom left/1px 34px,var(--c) bottom right/34px 1px,var(--c) bottom right/1px 34px;background-repeat:no-repeat;opacity:.6}
+.moh{font-family:var(--latin);font-weight:600;font-size:clamp(7rem,34vw,19rem);line-height:.9;letter-spacing:.02em;direction:ltr;background-size:250% 100%;background-position:50% 0;padding:0 .04em}
+.sub{font-family:var(--latin);font-size:clamp(1.15rem,5vw,2rem);letter-spacing:.32em;direction:ltr;margin-top:18px;padding-inline-start:.32em;color:var(--ivory)}
+.tag{font-family:var(--serif);font-size:clamp(1.45rem,5vw,2.2rem);line-height:1.6;margin-top:36px}
+.actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:44px;width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:8px 36px;border:1px solid var(--gold);font-weight:500;font-size:1.02rem;transition:background-color .35s,color .35s}
+.btn-gold{background:var(--gold);color:var(--black)}
+.btn-gold:hover{background:#E3C47E}
+.btn-line:hover{background:var(--gold);color:var(--black)}
+.hero .btn{min-width:210px}
+
+/* why */
+.why{display:grid;gap:56px;text-align:center}
+.why article{border-top:1px solid rgba(201,164,92,.4);padding-top:34px}
+.why h3{color:var(--gold);margin-bottom:8px}
+.why p{max-width:30ch;margin:auto;opacity:.85}
+
+/* services */
+.services{background:var(--beige);color:var(--black)}
+.grid{display:grid;gap:24px}
+.card{background:var(--ivory);border:1px solid rgba(128,96,31,.28);padding:38px 28px 28px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.card p{color:#4D4536;max-width:32ch;margin-top:8px;flex-grow:1}
+.ratio{display:block;border:1px solid var(--gold-deep);margin-bottom:24px;height:46px}
+.ratio.v{width:26px}.ratio.i{width:46px}
+.price{margin:26px 0 22px;color:var(--gold-deep);line-height:1}
+.price b{font-family:var(--latin);font-weight:600;font-size:3.6rem;font-variant-numeric:lining-nums}
+.price{white-space:nowrap}
+.price.range b{font-size:2.7rem}
+.price span{font-family:var(--serif);font-size:1.3rem}
+.card .btn{width:100%;border-color:var(--black)}
+.card .btn-line:hover{background:var(--black);color:var(--ivory)}
+.pack{background:var(--black);color:var(--beige);border:1px solid var(--gold);outline:1px solid rgba(201,164,92,.5);outline-offset:-9px}
+.pack p{color:var(--beige)}
+.pack .price{color:var(--gold)}
+.pack .btn{border-color:var(--gold)}
+.pack .btn-gold{background:var(--gold)}.pack .btn-gold:hover{background:#E3C47E}
+
+/* steps */
+.steps{list-style:none;display:grid;gap:52px;counter-reset:s;text-align:center}
+.steps li{counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:72px;height:72px;margin:0 auto 18px;border:1px solid var(--gold);border-radius:50%;font-family:var(--latin);font-size:2.2rem;color:var(--gold)}
+.steps p{opacity:.85}
+
+footer{background:var(--coal);border-top:1px solid rgba(201,164,92,.3);text-align:center;padding:80px 24px calc(48px + env(safe-area-inset-bottom))}
+footer .logo{font-family:var(--latin);font-size:4.5rem;font-weight:600;line-height:1;direction:ltr}
+.contacts{display:flex;flex-direction:column;align-items:center;gap:8px;margin:32px 0 40px}
+.contacts a{padding:8px 4px;border-bottom:1px solid rgba(201,164,92,.35)}
+footer small{opacity:.55}
+
+@media(min-width:760px){
+ .why,.steps{grid-template-columns:repeat(3,1fr);gap:40px}
+ .grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(min-width:1040px){.grid{grid-template-columns:repeat(3,1fr)}}
+
+/* motion */
+@media(prefers-reduced-motion:no-preference){
+ .moh{animation:sheen 2.8s .4s ease-out both}
+ .sub,.tag,.actions{animation:up 1s ease-out both}.sub{animation-delay:.3s}.tag{animation-delay:.5s}.actions{animation-delay:.7s}
+ .js .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
+ .js .reveal.in{opacity:1;transform:none}
+}
+@keyframes sheen{from{background-position:100% 0;opacity:0}30%{opacity:1}to{background-position:50% 0}}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* image slots */
+.shot{position:relative;width:100%;aspect-ratio:4/5;margin-bottom:26px;display:grid;place-items:center;overflow:hidden;border:1px solid rgba(128,96,31,.28);background:linear-gradient(160deg,#EFE5D0,#DCCBA6)}
+.shot .ratio{margin:0}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pack .shot{background:linear-gradient(160deg,#1C1811,#090806);border-color:rgba(201,164,92,.35)}
+
+/* order form */
+button.btn{font-family:var(--sans);background-color:transparent;color:inherit;cursor:pointer;line-height:1.6}
+button.btn-gold{background-color:var(--gold);color:var(--black)}
+button.btn-gold:hover{background-color:#E3C47E}
+.card button.btn-line:hover{background:var(--black);color:var(--ivory)}
+button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+dialog{margin:auto;width:min(520px,100% - 24px);max-height:92vh;max-height:92dvh;overflow-y:auto;background:var(--coal);color:var(--beige);border:1px solid var(--gold);padding:28px 22px 32px;overscroll-behavior:contain}
+dialog::backdrop{background:rgba(0,0,0,.82)}
+body:has(dialog[open]){overflow:hidden}
+.close{display:block;margin-inline-start:auto;width:44px;height:44px;border:0;background:none;color:var(--gold);font-size:2rem;line-height:1;cursor:pointer}
+dialog h2{font-size:2.2rem;margin-bottom:24px}
+form{display:grid;gap:18px}
+label{display:grid;gap:6px;font-weight:500;font-size:.98rem}
+input,select,textarea{width:100%;min-height:52px;padding:10px 14px;font:300 16px/1.6 var(--sans);color:var(--ivory);background:var(--black);border:1px solid rgba(201,164,92,.45);border-radius:0}
+textarea{min-height:120px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+input[type=tel]{direction:ltr;text-align:right}
+.hp{position:absolute;left:-9999px}
+dialog .btn{width:100%}
+.btn:disabled{opacity:.6;cursor:wait}
+.error{color:#F0B7A4}
+.error a{text-decoration:underline}
+.done{text-align:center;display:grid;gap:22px}
+.done[hidden],form[hidden]{display:none}
+.done p:first-child{font-family:var(--serif);font-size:1.7rem;line-height:1.7}
+.done b{display:block;white-space:nowrap;font-family:var(--latin);font-size:clamp(1.5rem,7vw,2.2rem);color:var(--gold);direction:ltr}
 </style>
 </head>
 <body>
 
-<header><div class="wrap">
-  <a class="logo" href="#top">moh.<b>visuals</b>_dz</a>
-  <a class="btn" href="#order">اطلب دروك</a>
-</div></header>
-
-<main id="top">
-<div class="hero"><div class="wrap">
-  <span class="tag">📍 من بسكرة · نخدم أونلاين</span>
-  <h1>خلّي محلّك <span>يبان</span><br>ويجيب الزبائن</h1>
-  <p>أنا Mohamed، نصمملك لوغو ومنشورات وفيديوهات إشهار بالذكاء الصناعي، ونتهلالك في صفحاتك التجارية.</p>
+<header class="hero">
+  <span class="frame" aria-hidden="true"></span>
+  <h1 class="moh gold">MOH</h1>
+  <p class="sub">AI VIDEO ADS</p>
+  <p class="tag">نخلي براندك يبان بروفيسيونال</p>
   <div class="actions">
-    <a class="btn" href="#order">ابعت طلبك</a>
-    <a class="btn ghost" href="#prices">شوف الأسعار</a>
+    <a class="btn btn-gold" href="#services">اطلب خدمتك</a>
+    <a class="btn btn-line" href="https://instagram.com/moh.visuals_dz" target="_blank" rel="noopener">شوف أعمالنا</a>
   </div>
+</header>
 
-  <svg class="art" viewBox="0 0 800 520" role="img" aria-label="تليفون يعرض فيديو إشهار">
-    <defs>
-      <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6a00"/><stop offset="1" stop-color="#ffb020"/></linearGradient>
-      <radialGradient id="r"><stop offset="0" stop-color="#ff6a00" stop-opacity=".55"/><stop offset="1" stop-color="#ff6a00" stop-opacity="0"/></radialGradient>
-    </defs>
-    <rect width="800" height="520" fill="#111"/>
-    <circle cx="400" cy="260" r="330" fill="url(#r)"/>
-    <g fill="none" stroke="#ff6a00" stroke-opacity=".3"><circle cx="400" cy="260" r="210"/><circle cx="400" cy="260" r="290"/></g>
-    <rect x="285" y="35" width="230" height="450" rx="38" fill="#050505" stroke="#444" stroke-width="4"/>
-    <rect x="299" y="50" width="202" height="420" rx="26" fill="url(#g)"/>
-    <circle cx="400" cy="200" r="55" fill="#111"/><path d="M385 172l45 28-45 28z" fill="#fff"/>
-    <rect x="320" y="370" width="160" height="14" rx="7" fill="#111"/>
-    <rect x="360" y="398" width="120" height="10" rx="5" fill="#111" opacity=".6"/>
-    <rect x="320" y="435" width="160" height="6" rx="3" fill="#111" opacity=".35"/><rect x="320" y="435" width="95" height="6" rx="3" fill="#111"/>
-    <g transform="translate(75 105) rotate(-8)"><rect width="160" height="105" rx="18" fill="#1b1b1b" stroke="#ff6a00" stroke-width="3"/><circle cx="62" cy="55" r="30" fill="none" stroke="url(#g)" stroke-width="10"/><circle cx="62" cy="55" r="10" fill="#fff"/><path d="M110 40l35-18v66l-35-18z" fill="url(#g)"/></g>
-    <g transform="translate(570 300) rotate(9)"><rect width="150" height="150" rx="20" fill="#1b1b1b" stroke="#ffb020" stroke-width="3"/><path d="M15 115l40-48 28 30 20-22 32 40z" fill="url(#g)"/><circle cx="108" cy="40" r="17" fill="#fff"/></g>
-    <g fill="#ffb020"><path d="M620 90l10 28 28 10-28 10-10 28-10-28-28-10 28-10z"/><path d="M160 350l7 19 19 7-19 7-7 19-7-19-19-7 19-7z"/></g>
-  </svg>
-</div></div>
-
-<div class="strip" aria-hidden="true"><div id="marq"></div></div>
-
-<section><div class="wrap">
-  <h2>واش نقدر نديرلك</h2>
-  <p class="sub">محل، منتج، ولا مناسبة</p>
-  <div class="gallery">
-    <figure>
-      <svg class="art" viewBox="0 0 400 400" aria-hidden="true"><rect width="400" height="400" fill="#17100a"/><circle cx="200" cy="200" r="170" fill="#ff6a00" opacity=".14"/><path d="M80 170h240v150H80z" fill="#222"/><path d="M65 120h270l15 55H50z" fill="#ff6a00"/><g fill="#ffb020"><path d="M110 120h45l-3 55h-52zM200 120h45l10 55h-55z"/></g><rect x="105" y="205" width="85" height="70" fill="#ffd9a0"/><rect x="225" y="205" width="70" height="115" fill="#0a0a0a" stroke="#ff6a00" stroke-width="5"/><rect x="130" y="80" width="140" height="30" rx="8" fill="#fff"/><path d="M40 320h320" stroke="#ff6a00" stroke-width="6"/></svg>
-      <figcaption>إشهار محلك</figcaption>
-    </figure>
-    <figure>
-      <svg class="art" viewBox="0 0 400 400" aria-hidden="true"><rect width="400" height="400" fill="#100d14"/><circle cx="200" cy="190" r="150" fill="#ffb020" opacity=".16"/><ellipse cx="200" cy="325" rx="130" ry="24" fill="#222"/><rect x="150" y="145" width="100" height="175" rx="22" fill="#ff6a00"/><rect x="170" y="112" width="60" height="38" fill="#ddd"/><rect x="160" y="65" width="80" height="52" rx="10" fill="#222" stroke="#ffb020" stroke-width="4"/><rect x="165" y="200" width="70" height="65" rx="8" fill="#111"/><path d="M167 165v135" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".5"/><path d="M95 110l8 22 22 8-22 8-8 22-8-22-22-8 22-8zM310 210l6 17 17 6-17 6-6 17-6-17-17-6 17-6z" fill="#ffb020"/></svg>
-      <figcaption>فيديو منتجك</figcaption>
-    </figure>
-    <figure>
-      <svg class="art" viewBox="0 0 400 400" aria-hidden="true"><rect width="400" height="400" fill="#140d0b"/><circle cx="200" cy="210" r="160" fill="#ff6a00" opacity=".16"/><rect x="90" y="230" width="220" height="100" rx="18" fill="#ff6a00"/><rect x="125" y="160" width="150" height="75" rx="16" fill="#ffb020"/><path d="M90 260q27 35 55 0t55 0t55 0t55 0v-30H90z" fill="#fff"/><g stroke="#fff" stroke-width="10"><path d="M160 160v-45M200 160v-55M240 160v-45"/></g><g fill="#ffb020"><ellipse cx="160" cy="98" rx="9" ry="15"/><ellipse cx="200" cy="88" rx="9" ry="15"/><ellipse cx="240" cy="98" rx="9" ry="15"/></g><g fill="#fff"><circle cx="70" cy="90" r="7"/><circle cx="330" cy="120" r="9"/><circle cx="320" cy="60" r="5"/><circle cx="60" cy="190" r="5"/></g><path d="M50 335h300" stroke="#444" stroke-width="10"/></svg>
-      <figcaption>تهنئة عيد ميلاد وزواج</figcaption>
-    </figure>
+<main>
+<section>
+  <div class="wrap">
+    <h2 class="reveal">لماذا نحن؟</h2>
+    <div class="why">
+      <article class="reveal"><h3>جودة سينمائية</h3><p>إضاءة وألوان وحركة كاميرا تخلي الإشهار يبان كي تاع الماركات الكبيرة.</p></article>
+      <article class="reveal"><h3>تسليم سريع</h3><p>الذكاء الاصطناعي يختصر التصوير، وفيديوك يوصلك بلا ما تستنى بزاف.</p></article>
+      <article class="reveal"><h3>سعر في المتناول</h3><p>أسعار واضحة تبدا من 500 دج، تعرف شحال تخلص من قبل.</p></article>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section id="prices"><div class="wrap">
-  <h2>الأسعار</h2>
-  <p class="sub">اعفس على الخدمة باش تتزاد في الطلب</p>
-  <div class="plans" id="plans"></div>
-</div></section>
-
-<section><div class="wrap">
-  <h2>كيفاش نخدمو</h2>
-  <div class="steps">
-    <div class="step"><b>1</b>تختار الخدمة وتعمّر الاستمارة.</div>
-    <div class="step"><b>2</b>يوصلني طلبك في واتساب ونتفاهمو على التفاصيل.</div>
-    <div class="step"><b>3</b>نخدملك ونبعتلك الخدمة.</div>
+<section class="services" id="services">
+  <div class="wrap">
+    <h2 class="reveal">خدماتنا وأسعارنا</h2>
+    <div class="grid">
+      <article class="card reveal">
+        <div class="shot">
+          <span class="ratio v" aria-hidden="true"></span>
+          <!-- هنا حط صورة خدمة فيديو المنتج : سمي الصورة product.jpg وحطها حدا index.html -->
+          <img src="product.jpg" alt="فيديو المنتج" loading="lazy" onerror="this.remove()">
+        </div>
+        <h3>فيديو إشهاري لمنتج</h3>
+        <p>منتوجك في الواجهة، بإضاءة وحركة تبان فيها كل تفصيلة.</p>
+        <div class="price"><b dir="ltr">1000</b> <span>دج</span></div>
+        <button type="button" class="btn btn-line order" data-service="فيديو إشهاري لمنتج">اطلب هذي الخدمة</button>
+      </article>
+      <article class="card reveal">
+        <div class="shot">
+          <span class="ratio v" aria-hidden="true"></span>
+          <!-- هنا حط صورة خدمة فيديو المحل / المطعم / القهوة : سمي الصورة shop.jpg وحطها حدا index.html -->
+          <img src="shop.jpg" alt="فيديو المحل / المطعم / القهوة" loading="lazy" onerror="this.remove()">
+        </div>
+        <h3>فيديو إشهاري لمحل / مطعم / قهوة</h3>
+        <p>جو المكان تاعك في فيديو يخلي الزبون يحب يزوره.</p>
+        <div class="price"><b dir="ltr">1500</b> <span>دج</span></div>
+        <button type="button" class="btn btn-line order" data-service="فيديو إشهاري لمحل / مطعم / قهوة">اطلب هذي الخدمة</button>
+      </article>
+      <article class="card reveal">
+        <div class="shot">
+          <span class="ratio v" aria-hidden="true"></span>
+          <!-- هنا حط صورة خدمة فيديو Reels / TikTok : سمي الصورة reels.jpg وحطها حدا index.html -->
+          <img src="reels.jpg" alt="فيديو Reels / TikTok" loading="lazy" onerror="this.remove()">
+        </div>
+        <h3>فيديو Reels / TikTok إشهاري</h3>
+        <p>فيديو عمودي سريع، مخدوم باش يحبّس الصباع من السكرول.</p>
+        <div class="price"><b dir="ltr">2000</b> <span>دج</span></div>
+        <button type="button" class="btn btn-line order" data-service="فيديو Reels / TikTok إشهاري">اطلب هذي الخدمة</button>
+      </article>
+      <article class="card reveal">
+        <div class="shot">
+          <span class="ratio v" aria-hidden="true"></span>
+          <!-- هنا حط صورة خدمة فيديو UGC : سمي الصورة ugc.jpg وحطها حدا index.html -->
+          <img src="ugc.jpg" alt="فيديو UGC" loading="lazy" onerror="this.remove()">
+        </div>
+        <h3>فيديو UGC بالذكاء الاصطناعي</h3>
+        <p>شخصية تهدر على منتوجك بطريقة طبيعية، كأنها تجربة زبون.</p>
+        <div class="price"><b dir="ltr">3000</b> <span>دج</span></div>
+        <button type="button" class="btn btn-line order" data-service="فيديو UGC بالذكاء الاصطناعي">اطلب هذي الخدمة</button>
+      </article>
+      <article class="card reveal">
+        <div class="shot">
+          <span class="ratio i" aria-hidden="true"></span>
+          <!-- هنا حط صورة خدمة تصميم الصورة الإشهارية : سمي الصورة design.jpg وحطها حدا index.html -->
+          <img src="design.jpg" alt="تصميم الصورة الإشهارية" loading="lazy" onerror="this.remove()">
+        </div>
+        <h3>تصميم صورة إشهارية</h3>
+        <p>تصميم نقي للعروض والمنشورات.</p>
+        <div class="price range"><b dir="ltr">500 - 700</b> <span>دج</span></div>
+        <button type="button" class="btn btn-line order" data-service="تصميم صورة إشهارية">اطلب هذي الخدمة</button>
+      </article>
+      <article class="card pack reveal">
+        <div class="shot">
+          <span class="ratio v" aria-hidden="true"></span>
+          <!-- هنا حط صورة خدمة الباقة الشهرية : سمي الصورة pack.jpg وحطها حدا index.html -->
+          <img src="pack.jpg" alt="الباقة الشهرية" loading="lazy" onerror="this.remove()">
+        </div>
+        <h3 class="gold">باقة شهرية</h3>
+        <p>4 فيديوهات و4 تصاميم في الشهر، باش صفحتك تبقى حية ومنظمة.</p>
+        <div class="price range"><b dir="ltr">3000 - 3500</b> <span>دج</span></div>
+        <button type="button" class="btn btn-gold order" data-service="باقة شهرية">اطلب هذي الخدمة</button>
+      </article>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section id="order"><div class="wrap">
-  <h2>ابعت طلبك</h2>
-  <p class="sub">عمّر وابعت، تكمل في واتساب</p>
-  <form id="f">
-    <label for="n">الاسم</label>
-    <input id="n" required autocomplete="name" placeholder="اسمك">
-    <label for="ph">رقم الهاتف</label>
-    <input id="ph" type="tel" inputmode="numeric" autocomplete="tel" dir="ltr" style="text-align:right" required maxlength="10" pattern="0[5-7][0-9]{8}" placeholder="0XXXXXXXXX" title="رقم موبايل من 10 أرقام يبدا بـ 05 ولا 06 ولا 07">
-    <label for="w">الولاية</label>
-    <select id="w" required><option value="">اختار ولايتك</option><option>أدرار</option><option>آفلو</option><option>الأبيض سيدي الشيخ</option><option>الأغواط</option><option>البليدة</option><option>البويرة</option><option>البيض</option><option>الجزائر</option><option>الجلفة</option><option>الشلف</option><option>الطارف</option><option>العريشة</option><option>القنطرة</option><option>المدية</option><option>المسيلة</option><option>المغير</option><option>المنيعة</option><option>النعامة</option><option>الوادي</option><option>إليزي</option><option>أم البواقي</option><option>أولاد جلال</option><option>بئر العاتر</option><option>باتنة</option><option>بجاية</option><option>برج باجي مختار</option><option>برج بوعريريج</option><option>بريكة</option><option>بسكرة</option><option>بشار</option><option>بني عباس</option><option>بوسعادة</option><option>بومرداس</option><option>تبسة</option><option>تقرت</option><option>تلمسان</option><option>تمنراست</option><option>تندوف</option><option>تيارت</option><option>تيبازة</option><option>تيزي وزو</option><option>تيسمسيلت</option><option>تيميمون</option><option>جانت</option><option>جيجل</option><option>خنشلة</option><option>سطيف</option><option>سعيدة</option><option>سكيكدة</option><option>سوق أهراس</option><option>سيدي بلعباس</option><option>عنابة</option><option>عين الدفلى</option><option>عين تموشنت</option><option>عين صالح</option><option>عين قزام</option><option>عين وسارة</option><option>غرداية</option><option>غليزان</option><option>قالمة</option><option>قسنطينة</option><option>قصر البخاري</option><option>قصر الشلالة</option><option>مستغانم</option><option>مسعد</option><option>معسكر</option><option>ميلة</option><option>ورقلة</option><option>وهران</option></select>
-    <label for="s">نوع الخدمة</label>
-    <select id="s" required><option value="">اختار الخدمة</option></select>
-    <label for="d">واش تحب؟</label>
-    <textarea id="d" rows="4" required placeholder="مثلا: محل ملابس، حاب فيديو إشهار للسلعة الجديدة..."></textarea>
-    <button class="btn" type="submit">ابعت الطلب</button>
-    <a id="fallback" target="_blank" rel="noopener">إذا ما تحلش واتساب، اعفس هنا</a>
-  </form>
-</div></section>
+<section>
+  <div class="wrap">
+    <h2 class="reveal">كيفاش تطلب؟</h2>
+    <ol class="steps">
+      <li class="reveal"><h3>اختر خدمتك</h3><p>شوف الأسعار وخيّر لي تناسبك.</p></li>
+      <li class="reveal"><h3>عمّر الاستمارة</h3><p>اكتب التفاصيل وابعت الطلب، ونتواصلو معاك.</p></li>
+      <li class="reveal"><h3>استلم فيديوك</h3><p>يوصلك واجد للنشر.</p></li>
+    </ol>
+  </div>
+</section>
 </main>
 
 <footer>
-  <div class="logo">moh.<b>visuals</b>_dz</div>
-  <p>Instagram: <a href="https://instagram.com/mohamed.__tr" target="_blank" rel="noopener"><bdi dir="ltr">@mohamed.__tr</bdi></a> · TikTok: <a href="https://tiktok.com/@mohamed_._tr" target="_blank" rel="noopener"><bdi dir="ltr">@mohamed_._tr</bdi></a></p>
+  <p class="logo gold">MOH</p>
+  <div class="contacts">
+    <a href="https://instagram.com/moh.visuals_dz" target="_blank" rel="noopener">انستغرام: <bdi dir="ltr">moh.visuals_dz</bdi></a>
+    <a href="https://wa.me/213555650283" target="_blank" rel="noopener">واتساب: <bdi dir="ltr">0555650283</bdi></a>
+  </div>
+  <small><bdi dir="ltr">moh.visuals_dz</bdi></small>
 </footer>
 
-<a class="wa" href="https://wa.me/213555650283" target="_blank" rel="noopener">واتساب 💬</a>
+<script>
+if('IntersectionObserver' in window){
+  document.documentElement.classList.add('js');
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+}
+</script>
+
+<dialog id="orderBox" aria-labelledby="orderTitle">
+  <button type="button" class="close" aria-label="سكّر">×</button>
+  <h2 id="orderTitle">اطلب خدمتك</h2>
+  <form id="orderForm">
+    <label>الاسم الكامل<input name="name" required maxlength="80" autocomplete="name"></label>
+    <label>رقم الهاتف<input name="phone" type="tel" required inputmode="tel" autocomplete="tel" placeholder="05XX XX XX XX" maxlength="20"></label>
+    <label>الولاية<select name="wilaya" required><option value="">اختر ولايتك</option><option value="01 - أدرار">01 - أدرار</option><option value="02 - الشلف">02 - الشلف</option><option value="03 - الأغواط">03 - الأغواط</option><option value="04 - أم البواقي">04 - أم البواقي</option><option value="05 - باتنة">05 - باتنة</option><option value="06 - بجاية">06 - بجاية</option><option value="07 - بسكرة">07 - بسكرة</option><option value="08 - بشار">08 - بشار</option><option value="09 - البليدة">09 - البليدة</option><option value="10 - البويرة">10 - البويرة</option><option value="11 - تمنراست">11 - تمنراست</option><option value="12 - تبسة">12 - تبسة</option><option value="13 - تلمسان">13 - تلمسان</option><option value="14 - تيارت">14 - تيارت</option><option value="15 - تيزي وزو">15 - تيزي وزو</option><option value="16 - الجزائر">16 - الجزائر</option><option value="17 - الجلفة">17 - الجلفة</option><option value="18 - جيجل">18 - جيجل</option><option value="19 - سطيف">19 - سطيف</option><option value="20 - سعيدة">20 - سعيدة</option><option value="21 - سكيكدة">21 - سكيكدة</option><option value="22 - سيدي بلعباس">22 - سيدي بلعباس</option><option value="23 - عنابة">23 - عنابة</option><option value="24 - قالمة">24 - قالمة</option><option value="25 - قسنطينة">25 - قسنطينة</option><option value="26 - المدية">26 - المدية</option><option value="27 - مستغانم">27 - مستغانم</option><option value="28 - المسيلة">28 - المسيلة</option><option value="29 - معسكر">29 - معسكر</option><option value="30 - ورقلة">30 - ورقلة</option><option value="31 - وهران">31 - وهران</option><option value="32 - البيض">32 - البيض</option><option value="33 - إليزي">33 - إليزي</option><option value="34 - برج بوعريريج">34 - برج بوعريريج</option><option value="35 - بومرداس">35 - بومرداس</option><option value="36 - الطارف">36 - الطارف</option><option value="37 - تندوف">37 - تندوف</option><option value="38 - تيسمسيلت">38 - تيسمسيلت</option><option value="39 - الوادي">39 - الوادي</option><option value="40 - خنشلة">40 - خنشلة</option><option value="41 - سوق أهراس">41 - سوق أهراس</option><option value="42 - تيبازة">42 - تيبازة</option><option value="43 - ميلة">43 - ميلة</option><option value="44 - عين الدفلى">44 - عين الدفلى</option><option value="45 - النعامة">45 - النعامة</option><option value="46 - عين تموشنت">46 - عين تموشنت</option><option value="47 - غرداية">47 - غرداية</option><option value="48 - غليزان">48 - غليزان</option><option value="49 - تيميمون">49 - تيميمون</option><option value="50 - برج باجي مختار">50 - برج باجي مختار</option><option value="51 - أولاد جلال">51 - أولاد جلال</option><option value="52 - بني عباس">52 - بني عباس</option><option value="53 - عين صالح">53 - عين صالح</option><option value="54 - عين قزام">54 - عين قزام</option><option value="55 - تقرت">55 - تقرت</option><option value="56 - جانت">56 - جانت</option><option value="57 - المغير">57 - المغير</option><option value="58 - المنيعة">58 - المنيعة</option><option value="59 - آفلو">59 - آفلو</option><option value="60 - الأبيض سيدي الشيخ">60 - الأبيض سيدي الشيخ</option><option value="61 - العريشة">61 - العريشة</option><option value="62 - القنطرة">62 - القنطرة</option><option value="63 - بريكة">63 - بريكة</option><option value="64 - بوسعادة">64 - بوسعادة</option><option value="65 - بئر العاتر">65 - بئر العاتر</option><option value="66 - قصر البخاري">66 - قصر البخاري</option><option value="67 - قصر الشلالة">67 - قصر الشلالة</option><option value="68 - عين وسارة">68 - عين وسارة</option><option value="69 - مسعد">69 - مسعد</option></select></label>
+    <label>نوع الخدمة<select name="service" required><option value="فيديو إشهاري لمنتج">فيديو إشهاري لمنتج</option><option value="فيديو إشهاري لمحل / مطعم / قهوة">فيديو إشهاري لمحل / مطعم / قهوة</option><option value="فيديو Reels / TikTok إشهاري">فيديو Reels / TikTok إشهاري</option><option value="فيديو UGC بالذكاء الاصطناعي">فيديو UGC بالذكاء الاصطناعي</option><option value="تصميم صورة إشهارية">تصميم صورة إشهارية</option><option value="باقة شهرية">باقة شهرية</option></select></label>
+    <label>تفاصيل الطلب<textarea name="details" required maxlength="1500" placeholder="واش حاب بالضبط؟ اسم المحل / المنتج"></textarea></label>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="error" role="alert" hidden></p>
+    <button class="btn btn-gold" type="submit">أرسل الطلب</button>
+  </form>
+  <div class="done" role="status" hidden>
+    <p>تم استلام طلبك بنجاح، راح نتواصلو معاك في أقرب وقت</p>
+    <p>رقم الطلب<b></b></p>
+    <button type="button" class="btn btn-line">سكّر</button>
+  </div>
+</dialog>
 
 <script>
-// بدّل الأسعار ولا الخدمات من هنا
-const plans=[
- {p:1000,t:"البداية",l:["تصميم لوغو لمحل","تصميم منشور Instagram / TikTok","كتابة وصف و سيناريو فيديو"]},
- {p:1500,t:"الفيديو",l:["فيديو إشهار 15 ثانية لمحل","فيديو منتج واحد (ملابس، أكل، مكياج)","فيديو تهنئة عيد ميلاد / زواج بالذكاء الصناعي"]},
- {p:3000,t:"المحترف",best:true,l:["باقة كاملة: لوغو + فيديو إشهار + 3 منشورات","فيديو إشهار 30 ثانية + صوت","إدارة TikTok لمدة أسبوع: 3 فيديوهات"]}
-];
-const sel=document.getElementById('s'),box=document.getElementById('plans');
-plans.forEach(g=>{
-  const card=document.createElement('div');card.className='plan'+(g.best?' best':'');
-  card.innerHTML=(g.best?'<span class="badge">⭐ الباقات الكبيرة</span>':'')+`<h3>${g.t}</h3><div class="price">${g.p} <small>DA</small></div><ul></ul>`;
-  const og=document.createElement('optgroup');og.label=g.p+' DA';
-  g.l.forEach(name=>{
-    const value=`${name} (${g.p} DA)`;
-    og.appendChild(new Option(name,value));
-    const li=document.createElement('li'),b=document.createElement('button');
-    b.type='button';b.textContent=name;
-    b.onclick=()=>{sel.value=value;document.getElementById('order').scrollIntoView()};
-    li.appendChild(b);card.querySelector('ul').appendChild(li);
-  });
-  sel.appendChild(og);box.appendChild(card);
+// ====== حط هنا رابط Google Apps Script (لي يخلص بـ /exec) ======
+const ORDERS_URL = "";
+// ==============================================================
+(()=>{
+const box=document.getElementById('orderBox'),form=document.getElementById('orderForm'),
+done=box.querySelector('.done'),err=form.querySelector('.error'),send=form.querySelector('[type=submit]');
+let id='';
+const newId=()=>{const d=new Date(),p=n=>String(n).padStart(2,'0');return 'MOH-'+p(d.getFullYear()%100)+p(d.getMonth()+1)+p(d.getDate())+'-'+Math.random().toString(36).slice(2,6).toUpperCase()};
+document.querySelectorAll('.order').forEach(b=>b.onclick=()=>{
+  if(!done.hidden){form.reset();done.hidden=true;form.hidden=false}
+  form.service.value=b.dataset.service;err.hidden=true;box.showModal();
 });
-const words=['لوغو','فيديو إشهار','منشورات','سيناريو','تهنئة','إدارة TikTok'].map(w=>`<span dir="rtl">${w} ✦</span>`).join('');
-document.getElementById('marq').innerHTML=words.repeat(8);
-document.getElementById('f').addEventListener('submit',e=>{
+box.querySelector('.close').onclick=done.querySelector('button').onclick=()=>box.close();
+form.oninput=()=>{id='';form.phone.setCustomValidity('')};
+form.onsubmit=async e=>{
   e.preventDefault();
-  const msg=`سلام، حاب نطلب خدمة 👋\nالاسم: ${document.getElementById('n').value.trim()}\nالهاتف: ${document.getElementById('ph').value}\nالولاية: ${document.getElementById('w').value}\nالخدمة: ${sel.value}\nالتفاصيل: ${document.getElementById('d').value.trim()}`;
-  const url='https://wa.me/213555650283?text='+encodeURIComponent(msg);
-  const a=document.getElementById('fallback');a.href=url;a.style.display='block';
-  window.location.href=url;
-});
+  const data=Object.fromEntries(new FormData(form));
+  data.name=data.name.trim();data.details=data.details.trim();
+  data.phone=data.phone.replace(/[\s.\-]/g,'');
+  if(!/^(0|\+213|00213)[5-7]\d{8}$/.test(data.phone)){form.phone.setCustomValidity('اكتب رقم صحيح، مثال: 0555123456');form.phone.reportValidity();return}
+  if(!data.name||!data.details){err.textContent='عمّر الاسم وتفاصيل الطلب.';err.hidden=false;return}
+  // مازال ما تربطش Google Sheets: الطلب يروح لواتساب
+  if(!ORDERS_URL){location.href='https://wa.me/213555650283?text='+encodeURIComponent(`سلام، حاب نطلب خدمة ${data.service}\nالاسم: ${data.name}\nالهاتف: ${data.phone}\nالولاية: ${data.wilaya}\nالتفاصيل: ${data.details}`);return}
+  id=id||newId();data.id=id;
+  send.disabled=true;send.textContent='راه يتبعث...';err.hidden=true;
+  const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),20000);
+  try{
+    const r=await fetch(ORDERS_URL,{method:'POST',body:JSON.stringify(data),signal:ctl.signal});
+    if(!(await r.json()).ok)throw 0;
+    done.querySelector('b').textContent=id;form.hidden=true;done.hidden=false;id='';
+  }catch(x){
+    const msg=`سلام، حاب نطلب خدمة ${data.service}\nالاسم: ${data.name}\nالهاتف: ${data.phone}\nالولاية: ${data.wilaya}\nالتفاصيل: ${data.details}`;
+    err.innerHTML='ما تبعثش الطلب. عاود جرب، ولا <a target="_blank" rel="noopener">ابعتو في واتساب</a>.';
+    err.querySelector('a').href='https://wa.me/213555650283?text='+encodeURIComponent(msg);err.hidden=false;
+  }finally{clearTimeout(timer);send.disabled=false;send.textContent='أرسل الطلب'}
+};
+})();
 </script>
 </body>
 </html>
